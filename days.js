@@ -10,7 +10,10 @@ const ADVENT_DAYS = [
   {
     "day": 2,
     "image": "day2.jpeg",
-    "text": "Une de mes photos préférées de toi. Tu sais pas manger et j'ai gardé la photo MDRRRRRR"
+    "text": "Une de mes photos préférées de toi. Tu sais pas manger et j'ai gardé la photo MDRRRRRR",
+    "songUrl": "https://open.spotify.com/track/0aNKeqaXgtsWkhnxfkC01l?si=2c840f014ac749f3",
+    "songTitle": "Albiceleste",
+    "songArtist": "Jazzy Bazz"
   },
   {
     "day": 3,
