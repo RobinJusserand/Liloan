@@ -18,7 +18,10 @@ const ADVENT_DAYS = [
   {
     "day": 3,
     "image": "day3.jpeg",
-    "text": "Meuf on mog trop sur la photo j'aime tellement t'es trop belle en plus \n😘❤️😘❤️"
+    "text": "Meuf on mog trop sur la photo j'aime tellement t'es trop belle en plus \n😘❤️😘❤️ Je t'aime fort ma lili",
+    "songUrl": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj?si=9db769108ad44754",
+    "songTitle": "Apocalypse",
+    "songArtist": "Cigarettes After Sex"
   },
   {
     "day": 4,
