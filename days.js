@@ -25,8 +25,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 4,
-    "image": "day4.jpg",
-    "text": "Ton message pour le Jour 4..."
+    "image": "day4.jpeg",
+    "text": "ON EST LES PLUS BOOOOOOOO\nBon vol pour Shanghai :) \nJe t'aime",
+    "songUrl": "https://open.spotify.com/track/0kav2DxndmxlsiT3pqXZjG?si=ad1eb92218f941c9",
+    "songTitle": "POP DAT THANG",
+    "songArtist": "DaBaby"
   },
   {
     "day": 5,
