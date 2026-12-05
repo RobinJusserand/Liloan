@@ -41,8 +41,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 6,
-    "image": "day6.jpg",
-    "text": "Ton message pour le Jour 6..."
+    "image": "day6.jpeg",
+    "text": "On es le meilleur power-couple baby :p\nJe t'aime ma jolie lili",
+    "songUrl": "https://open.spotify.com/track/1D9XWqsoNWIfLEzjHcrgMx?si=c549a2dce8b74857",
+    "songTitle": "Bad Time",
+    "songArtist": "Lil Tecca"
   },
   {
     "day": 7,
