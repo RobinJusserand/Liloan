@@ -49,8 +49,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 7,
-    "image": "day7.jpg",
-    "text": "Ton message pour le Jour 7..."
+    "image": "day7.jpeg",
+    "text": "Meme avec mes cheveux longs, jsuis trop bg baby !\nBisous mon amour :p",
+    "songUrl": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL?si=ee1bc38362c0436b",
+    "songTitle": "Die Trying",
+    "songArtist": "Drake, PND"
   },
   {
     "day": 8,
