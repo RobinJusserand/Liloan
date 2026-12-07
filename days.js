@@ -57,8 +57,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 8,
-    "image": "day8.jpg",
-    "text": "Ton message pour le Jour 8..."
+    "image": "day8.jpeg",
+    "text": "JE MOG AVEC SHAURYA A HANOIIIIIIIII GRR PAW PAW",
+    "songUrl": "https://open.spotify.com/track/2E5JwQRxlWVKs7OjRbMyFQ?si=b62dbe35feb542a7",
+    "songTitle": "Type A N***a",
+    "songArtist": "Nino Breeze"
   },
   {
     "day": 9,
