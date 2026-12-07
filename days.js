@@ -57,16 +57,16 @@ const ADVENT_DAYS = [
   },
   {
     "day": 8,
-    "image": "day8.jpeg",
-    "text": "JE MOG AVEC SHAURYA A HANOIIIIIIIII GRR PAW PAW",
-    "songUrl": "https://open.spotify.com/track/2E5JwQRxlWVKs7OjRbMyFQ?si=b62dbe35feb542a7",
-    "songTitle": "Type A N***a",
-    "songArtist": "Nino Breeze"
+    "image": "day8.jpg",
+    "text": "Ton message pour le Jour 8..."
   },
   {
     "day": 9,
-    "image": "day9.jpg",
-    "text": "Ton message pour le Jour 9..."
+    "image": "day9.jpeg",
+    "text": "Souvenir d'une super soirée avec mon alcolo chérie :)",
+    "songUrl": "https://open.spotify.com/track/4J2oDU9oacz7lJ7H8A8P8v?si=f8bb06797a9143df",
+    "songTitle": "Mayonaka no door",
+    "songArtist": "Miki Matsubara"
   },
   {
     "day": 10,
