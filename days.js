@@ -57,8 +57,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 8,
-    "image": "day8.jpg",
-    "text": "Ton message pour le Jour 8..."
+    "image": "day8.jpeg",
+    "text": "Ma belle fille qui fait le cygne",
+    "songUrl": "https://open.spotify.com/track/2xizRhme7pYeITbH1NLLGt?si=bc05fd28781a4182",
+    "songTitle": "Swan Lake",
+    "songArtist": "Tchaikovsky"
   },
   {
     "day": 9,
