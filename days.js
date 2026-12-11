@@ -73,8 +73,9 @@ const ADVENT_DAYS = [
   },
   {
     "day": 10,
-    "image": "day10.jpg",
-    "text": "Ton message pour le Jour 10..."
+    "image": "day10.jpeg",
+    "text": "Madame ne sait TOUJOURS PAS manger",
+    "songUrl": "https://open.spotify.com/track/5N6lcz1UZJVaX2gFjREz5c?si=e96414a007b44ee4"
   },
   {
     "day": 11,
@@ -83,11 +84,8 @@ const ADVENT_DAYS = [
   },
   {
     "day": 12,
-    "image": "day12.jpeg",
-    "text": "le GOAT devant la maison des Papoys",
-    "songUrl": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH?si=6bea0914edbc4cc1",
-    "songTitle": "Happy",
-    "songArtist": "Pharrel Williams"
+    "image": "day12.jpg",
+    "text": "Ton message pour le Jour 12..."
   },
   {
     "day": 13,
