@@ -501,7 +501,7 @@
   <header>
     <div class="love-script">Pour toi, mon amour</div>
     <h1 id="main-title">Un peu de patience...</h1>
-    <p class="subtitle" id="main-subtitle">Une surprise t'attend ici dès le 1er décembre à minuit (heure du Vietnam).</p>
+    <p class="subtitle" id="main-subtitle">Une surprise t'attend ici dès le 1er décembre à minuit (heure de Paris).</p>
   </header>
 
   <!-- Secret Admin Uploader (?admin=true) -->
@@ -758,7 +758,6 @@
     // MAIN CALENDAR & ADMIN LOGIC
     // =========================================================================
     const TARGET_YEAR = 2026;
-    const VN_OFFSET_MS = 7 * 60 * 60 * 1000;
     const params = new URLSearchParams(window.location.search);
     const isPreview = params.get('preview') === 'true';
     const isAdmin = params.get('admin') === 'true';
@@ -1242,34 +1241,33 @@
     window.addEventListener('touchend', () => { isDrawing = false; });
 
     // =========================================================================
-    // SURPRISE MODE & VIETNAM COUNTDOWN ENGINE
+    // SURPRISE MODE & PARIS COUNTDOWN ENGINE (Europe/Paris)
     // =========================================================================
-    function getVietnamNow() {
+    function getParisNow() {
       const testDay = Number(params.get('testday'));
       if (testDay >= 1 && testDay <= 31) {
         return new Date(TARGET_YEAR, 11, testDay, 0, 1, 0);
       }
-      const now = new Date();
-      const utcMs = now.getTime() + (now.getTimezoneOffset() * 60000);
-      return new Date(utcMs + VN_OFFSET_MS);
+      const parisString = new Date().toLocaleString('en-US', { timeZone: 'Europe/Paris' });
+      return new Date(parisString);
     }
 
     function getMaxUnlockedDay() {
       if (isPreview || isAdmin) return 31;
-      const vnNow = getVietnamNow();
-      const year = vnNow.getFullYear();
-      const month = vnNow.getMonth();
+      const parisNow = getParisNow();
+      const year = parisNow.getFullYear();
+      const month = parisNow.getMonth();
 
       if (year < TARGET_YEAR || (year === TARGET_YEAR && month < 11)) return 0;
       if (year > TARGET_YEAR) return 31;
-      return Math.min(31, vnNow.getDate());
+      return Math.min(31, parisNow.getDate());
     }
 
     function updateViewAndCountdown() {
-      const vnNow = getVietnamNow();
+      const parisNow = getParisNow();
       const dec1 = new Date(TARGET_YEAR, 11, 1, 0, 0, 0);
       const dec31 = new Date(TARGET_YEAR, 11, 31, 0, 0, 0);
-      const isRevealed = isPreview || isAdmin || vnNow >= dec1;
+      const isRevealed = isPreview || isAdmin || parisNow >= dec1;
 
       const grid = document.getElementById('calendar-grid');
       const teaserBox = document.getElementById('teaser-box');
@@ -1282,25 +1280,25 @@
         teaserBox.classList.remove('visible');
         document.title = "31 jours avant le 31 décembre";
         titleEl.textContent = "31 jours avant nos retrouvailles";
-        subtitleEl.textContent = "Un nouveau souvenir se débloque chaque jour à minuit (heure du Vietnam) jusqu'au 31 décembre.";
+        subtitleEl.textContent = "Un nouveau souvenir se débloque chaque jour à minuit (heure de Paris) jusqu'au 31 décembre.";
       } else {
         document.body.classList.remove('revealed');
         grid.classList.remove('visible');
         teaserBox.classList.add('visible');
         document.title = "Un peu de patience...";
         titleEl.textContent = "Un peu de patience...";
-        subtitleEl.textContent = "Une surprise t'attend ici dès le 1er décembre à minuit (heure du Vietnam).";
+        subtitleEl.textContent = "Une surprise t'attend ici dès le 1er décembre à minuit (heure de Paris).";
       }
 
       let targetDate;
       let label;
 
-      if (vnNow < dec1) {
+      if (parisNow < dec1) {
         targetDate = dec1;
         label = "✨ Ouverture dans ✨";
-      } else if (vnNow < dec31) {
-        targetDate = new Date(vnNow.getFullYear(), vnNow.getMonth(), vnNow.getDate() + 1, 0, 0, 0);
-        const daysLeft = Math.ceil((dec31 - vnNow) / (1000 * 60 * 60 * 24));
+      } else if (parisNow < dec31) {
+        targetDate = new Date(parisNow.getFullYear(), parisNow.getMonth(), parisNow.getDate() + 1, 0, 0, 0);
+        const daysLeft = Math.ceil((dec31 - parisNow) / (1000 * 60 * 60 * 24));
         const jourWord = daysLeft > 1 ? 'jours' : 'jour';
         label = `Prochaine photo dans (${daysLeft} ${jourWord} avant le 31 déc.)`;
       } else {
@@ -1309,7 +1307,7 @@
         return;
       }
 
-      const diff = targetDate - vnNow;
+      const diff = targetDate - parisNow;
       const d = Math.floor(diff / (1000 * 60 * 60 * 24));
       const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
       const m = Math.floor((diff / 1000 / 60) % 60);
