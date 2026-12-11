@@ -79,8 +79,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 11,
-    "image": "day11.jpg",
-    "text": "Ton message pour le Jour 11..."
+    "image": "day11.jpeg",
+    "text": "2 GROS BGS QUI VONT VOIR UN FILM SUR SHREK ET OUAIS",
+    "songUrl": "https://open.spotify.com/track/1e3hPMCGrwPXYZ1DQhsiCE?si=1510fd4fc3a34864",
+    "songTitle": "Fairytale",
+    "songArtist": "Shrek"
   },
   {
     "day": 12,
