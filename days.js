@@ -84,8 +84,10 @@ const ADVENT_DAYS = [
   },
   {
     "day": 12,
-    "image": "day12.jpg",
-    "text": "Ton message pour le Jour 12..."
+    "image": "day12.jpeg",
+    "text": "le PLUS GROS BG devant la maison des PAPOYS",
+    "songUrl": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH?si=e3fc22a2cdc94bae",
+    "songTitle": "Happy"
   },
   {
     "day": 13,
