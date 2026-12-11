@@ -78,8 +78,11 @@ const ADVENT_DAYS = [
   },
   {
     "day": 11,
-    "image": "day11.jpg",
-    "text": "Ton message pour le Jour 11..."
+    "image": "day11.jpeg",
+    "text": "Le goat devant la maison des Papoy",
+    "songUrl": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH?si=32c8fcbc58694c82",
+    "songTitle": "Happy",
+    "songArtist": "Pharrel Williams"
   },
   {
     "day": 12,
