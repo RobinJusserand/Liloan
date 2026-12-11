@@ -78,16 +78,16 @@ const ADVENT_DAYS = [
   },
   {
     "day": 11,
-    "image": "day11.jpeg",
-    "text": "2 Bgs qui vont voir une animation 3d de Shrek",
-    "songUrl": "https://open.spotify.com/track/1e3hPMCGrwPXYZ1DQhsiCE?si=458de71e298a4570",
-    "songTitle": "Fairytale",
-    "songArtist": "Shrek jcrois"
+    "image": "day11.jpg",
+    "text": "Ton message pour le Jour 11..."
   },
   {
     "day": 12,
-    "image": "day12.jpg",
-    "text": "Ton message pour le Jour 12..."
+    "image": "day12.jpeg",
+    "text": "le GOAT devant la maison des Papoys",
+    "songUrl": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH?si=6bea0914edbc4cc1",
+    "songTitle": "Happy",
+    "songArtist": "Pharrel Williams"
   },
   {
     "day": 13,
