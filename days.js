@@ -95,7 +95,10 @@ const ADVENT_DAYS = [
   {
     "day": 13,
     "image": "day13.jpg",
-    "text": "Ton message pour le Jour 13..."
+    "text": "#GROSBG",
+    "songUrl": "https://open.spotify.com/track/7CHfZd74ATPJtkBaT80I87?si=5c7b53cddccc456f",
+    "songTitle": "Mec 2 Panam",
+    "songArtist": "JRK 19"
   },
   {
     "day": 14,
