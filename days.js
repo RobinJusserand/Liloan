@@ -107,14 +107,14 @@ const ADVENT_DAYS = [
   },
   {
     "day": 15,
-    "image": "day15.jpeg",
-    "text": "le plus beau des levers de soleils...",
-    "songUrl": "https://open.spotify.com/track/65rJGB39CJZ5iKEVlsBWC1?si=b6e20466bb9a45a3"
+    "image": "day15.jpg",
+    "text": "Ton message pour le Jour 15..."
   },
   {
     "day": 16,
-    "image": "day16.jpg",
-    "text": "Ton message pour le Jour 16..."
+    "image": "day16.jpeg",
+    "text": "Les meilleures montres James Bond avec la meilleure des filles",
+    "songUrl": "https://open.spotify.com/playlist/4qZq7OpsC1908XPKEFb9uZ?si=532db3f05ea1413a"
   },
   {
     "day": 17,
