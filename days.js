@@ -107,9 +107,9 @@ const ADVENT_DAYS = [
   },
   {
     "day": 15,
-    "image": "day15.jpeg",
+    "image": "day15.jpg",
     "text": "le plus beau des levers de soleils...",
-    "songTitle": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz?si=3283674f7cef4a30"
+    "songUrl": "https://open.spotify.com/track/65rJGB39CJZ5iKEVlsBWC1?si=b6e20466bb9a45a3"
   },
   {
     "day": 16,
