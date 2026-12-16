@@ -102,8 +102,9 @@ const ADVENT_DAYS = [
   },
   {
     "day": 14,
-    "image": "day14.jpg",
-    "text": "Ton message pour le Jour 14..."
+    "image": "day14.jpeg",
+    "text": "Le jour le plsu trsite de ma vie :(",
+    "songTitle": "https://open.spotify.com/track/6L5xbckRDXIf5K1pwTaGkD?si=a38ee6438d8b4cb4"
   },
   {
     "day": 15,
