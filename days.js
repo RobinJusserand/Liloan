@@ -117,7 +117,7 @@ const ADVENT_DAYS = [
   },
   {
     "day": 17,
-    "image": "day17.jpeg",
+    "image": "day17.jpg",
     "text": "Dinde gratuite :p",
     "songUrl": "https://open.spotify.com/track/6IichHAgWdiX16ALiAD1Ir?si=462fe64bc9c8471b"
   },
