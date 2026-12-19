@@ -128,8 +128,9 @@ const ADVENT_DAYS = [
   },
   {
     "day": 19,
-    "image": "day19.jpg",
-    "text": "Ton message pour le Jour 19..."
+    "image": "day19.jpeg",
+    "text": "trop bo la ha ling bay",
+    "songUrl": "https://open.spotify.com/track/4L0Iwsk1s8cbdBcEgdm8K5?si=9449c12633dc42ae"
   },
   {
     "day": 20,
